@@ -8,6 +8,20 @@
 	"files": {
 		"ignoreUnknown": false
 	},
+	"overrides": [
+		{
+			"includes": [
+				"routeTree.gen.ts"
+			],
+			"linter": {
+				"rules": {
+					"style": {
+						"noDefaultExport": "off"
+					}
+				}
+			}
+		}
+	],
 	"formatter": {
 		"indentStyle": "space",
 		"indentWidth": 2,
